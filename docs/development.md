@@ -67,7 +67,7 @@ main ブランチにプッシュすると GitHub Actions で自動デプロイ�
 | 言語 | TypeScript |
 | スタイリング | Tailwind CSS |
 | スライド表示 | reveal.js（カスタム飛騨テーマ） |
-| ルーティング | react-router-dom (HashRouter) |
+| ルーティング | react-router v7 (HashRouter, ライブラリモード) |
 | テスト | Vitest + React Testing Library |
 | デプロイ | GitHub Actions → GitHub Pages |
 

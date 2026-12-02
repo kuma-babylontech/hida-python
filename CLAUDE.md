@@ -10,7 +10,7 @@
 | 言語 | TypeScript |
 | スタイリング | Tailwind CSS |
 | スライド表示 | reveal.js |
-| ルーティング | react-router-dom (HashRouter) |
+| ルーティング | react-router v7 (HashRouter, ライブラリモード) |
 | テスト | Vitest + React Testing Library |
 | デプロイ | GitHub Actions → GitHub Pages |
 
