@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from 'react-router'
 import { SlideListItem, TagFilter } from '@/components/slides'
 import { getAllSlides, getAllTags } from '@/utils'
 import type { SlideMetadata } from '@/types'
